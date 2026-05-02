@@ -3,6 +3,7 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{hyperref}
 \usepackage{geometry}
+\usepackage{doi}
 \usepackage{booktabs}
 \geometry{margin=2.5cm}
 
@@ -70,6 +71,7 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
   \tableofcontents
 
   \newpage
+
   \section{Introduction}
 
     \subsection{Position in the programme}
@@ -126,6 +128,7 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       remains the result of~\cite{Beau2026q2}.
 
       \newpage
+
   \section{Setup: admissible sectors of $2I$}
     \label{sec:setup}
 
@@ -146,13 +149,13 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       \centering
       \begin{tabular}{ccccc}
         \toprule
-        $j$ & $\dim \chi_{2j+1}$ & $\lambda_j$ & $A^{\max}_j / c_\chi$ & $E(\hat{a},\hat{a})$ \\
+        $j$            & $\dim \chi_{2j+1}$ & $\lambda_j$ & $A^{\max}_j / c_\chi$ & $E(\hat{a},\hat{a})$ \\
         \midrule
-        $\tfrac{1}{2}$ & 2 & 18 & $1/\sqrt{18}$ & $-\tfrac{1}{4}$ \\
-        $1$            & 3 & 20 & $1/\sqrt{20}$ & $-\tfrac{2}{3}$ \\
-        $\tfrac{3}{2}$ & 4 & 18 & $1/\sqrt{18}$ & $-\tfrac{5}{4}$ \\
-        $2$            & 5 & 24 & $1/\sqrt{24}$ & $-2$ \\
-        $\tfrac{5}{2}$ & 6 & 28 & $1/\sqrt{28}$ & $-\tfrac{35}{12}$ \\
+        $\tfrac{1}{2}$ & 2                  & 18          & $1/\sqrt{18}$         & $-\tfrac{1}{4}$      \\
+        $1$            & 3                  & 20          & $1/\sqrt{20}$         & $-\tfrac{2}{3}$      \\
+        $\tfrac{3}{2}$ & 4                  & 18          & $1/\sqrt{18}$         & $-\tfrac{5}{4}$      \\
+        $2$            & 5                  & 24          & $1/\sqrt{24}$         & $-2$                 \\
+        $\tfrac{5}{2}$ & 6                  & 28          & $1/\sqrt{28}$         & $-\tfrac{35}{12}$    \\
         \bottomrule
       \end{tabular}
       \caption{Admissible sectors of $2I$ with generating set $S = 10a \cup 10b$.
@@ -165,15 +168,16 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
 
       The Born--Infeld parity involution on the Weil representation is the exchange $c \leftrightarrow q-c$
       of conjugate blocks, which acts on the representation $\chi_{2j+1}$ by complex conjugation:
-      $\rho_c \mapsto \overline{\rho_c} = \rho_{q-c}$ (O17, \cite{Beau2026a21}).
-      In any spin-$j$ representation of $\mathrm{SU}(2)$, complex conjugation is equivalent to time reversal,
-      which acts on the $J_z$-eigenbasis as~\cite{Beau2026m}:
+      $\rho_c \mapsto \overline{\rho_c} = \rho_{q-c}$ (O17,~\cite{Beau2026a21}).
+      In the standard Condon--Shortley phase convention, time reversal acts on the $J_z$-eigenbasis as
       \begin{equation}
         \mathcal{T}\,|m\rangle = (-1)^{j-m}\,|-m\rangle,
         \qquad m \in \{-j,\ldots,+j\},
         \label{eq:time-reversal}
       \end{equation}
-      and maps $J_a \mapsto -J_a$ for each angular momentum component.
+      and satisfies $\mathcal{T}^{-1}J_a\,\mathcal{T} = -J_a$ for each angular momentum component.
+      In any spin-$j$ representation of $\mathrm{SU}(2)$, complex conjugation is equivalent to this
+      time-reversal action.
       In particular, the $J_z$-eigenvalue of the conjugate block $\rho_{q-c}$ is $-m$ whenever the
       eigenvalue of $\rho_c$ is $m$.
       This is the BI parity action on spin eigenvalues:
@@ -235,16 +239,21 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       \end{definition}
 
       BI neutrality is forced by the structure of the admissible projection.
-      The BI indiscernibility of conjugate blocks (O17--O18, \cite{Beau2026a21,Beau2026a22}) states that no
+      The BI indiscernibility of conjugate blocks (O17--O18,~\cite{Beau2026a21,Beau2026a22}) states that no
       admissible observable can distinguish $\rho_c$ from $\rho_{q-c}$.
       The total angular momentum $\vec{J}^{\,\mathrm{tot}} = \vec{J}^{(1)} + \vec{J}^{(2)}$ is symmetric
       under exchange $c \leftrightarrow q-c$; a non-vanishing expectation
       $\langle \vec{J}^{\,\mathrm{tot}} \rangle_\psi \neq 0$ would define a preferred direction in
       $S^2 \subset \mathrm{Im}\,\mathbb{H}$, contradicting the icosahedral isotropy of the generating set $S$
       of $2I$~\cite{Beau2026a27}.
-      Since $|\psi\rangle$ is pure (phase coherence, Theorem~\ref{thm:phase-coherence}), zero expectation of
-      a positive operator forces zero eigenvalue:
-      $(J_a^{\mathrm{tot}})^2 |\psi\rangle = 0$ for all $a$, hence Definition~\ref{def:neutrality}.
+      The same indiscernibility also excludes residual variance of a total component: for each
+      $a \in \{x,y,z\}$, one has
+      $\langle\psi|(J_a^{\mathrm{tot}})^2|\psi\rangle = 0$.
+      Since $(J_a^{\mathrm{tot}})^2$ is a positive operator, this implies
+      $J_a^{\mathrm{tot}}|\psi\rangle = 0$.
+      Indeed, for any positive operator $A \geq 0$, the condition
+      $\langle\psi|A|\psi\rangle = 0$ gives $A^{1/2}|\psi\rangle = 0$, hence $A|\psi\rangle = 0$.
+      Applying this to $A=(J_a^{\mathrm{tot}})^2$ gives Definition~\ref{def:neutrality}.
 
     \subsection{Recursion identifies the singlet}
 
@@ -307,8 +316,11 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       \end{lemma}
 
       \begin{proof}
-        The time-reversal operator $\mathcal{T}$ acts on the spin-$j$ representation as
-        $\mathcal{T}|m\rangle = (-1)^{j-m}|-m\rangle$~\eqref{eq:time-reversal}, so
+        We use the standard Condon--Shortley phase convention, in which the antiunitary
+        time-reversal operator $\mathcal{T}$ acts on the spin-$j$ representation as
+        $\mathcal{T}|m\rangle = (-1)^{j-m}|-m\rangle$~\eqref{eq:time-reversal} and satisfies
+        $\mathcal{T}^{-1}J_b\,\mathcal{T} = -J_b$.
+        Hence
         $|\Omega_j\rangle = \frac{1}{\sqrt{2j+1}}\sum_m |m\rangle \otimes \mathcal{T}|m\rangle$.
         Using the resolution of identity $\sum_m |m\rangle\langle m| = \mathbf{1}$:
         \begin{align}
@@ -318,8 +330,7 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
           &= \frac{1}{2j+1}\,\tr\!\bigl(J_a\,(\mathcal{T}^{-1}J_b\,\mathcal{T})\bigr).
           \label{eq:trace-step}
         \end{align}
-        Time reversal reverses angular momentum: $\mathcal{T}^{-1}J_b\,\mathcal{T} = -J_b$.
-        Substituting into~\eqref{eq:trace-step}:
+        Substituting $\mathcal{T}^{-1}J_b\,\mathcal{T} = -J_b$ into~\eqref{eq:trace-step} gives
         \begin{equation}
           \langle\Omega_j|J_a^{(1)}J_b^{(2)}|\Omega_j\rangle
           = -\frac{\tr_j(J_a J_b)}{2j+1}.
@@ -382,19 +393,19 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
           $j$ & $j(j+1)/3$ & $E(\hat{a},\hat{b})$ & Tsirelson-type bound
           & Normalised to $j=\tfrac{1}{2}$ \\
           \midrule
-          $\tfrac{1}{2}$ & $\tfrac{1}{4}$    & $-\tfrac{1}{4}(\hat{a}\cdot\hat{b})$
+          $\tfrac{1}{2}$ & $\tfrac{1}{4}$ & $-\tfrac{1}{4}(\hat{a}\cdot\hat{b})$
           & $\tfrac{1}{4}\cdot 2\sqrt{2}$
           & $1$ \\
-          $1$            & $\tfrac{2}{3}$    & $-\tfrac{2}{3}(\hat{a}\cdot\hat{b})$
+          $1$ & $\tfrac{2}{3}$ & $-\tfrac{2}{3}(\hat{a}\cdot\hat{b})$
           & $\tfrac{2}{3}\cdot 2\sqrt{2}$
           & $\tfrac{8}{3}$ \\
-          $\tfrac{3}{2}$ & $\tfrac{5}{4}$    & $-\tfrac{5}{4}(\hat{a}\cdot\hat{b})$
+          $\tfrac{3}{2}$ & $\tfrac{5}{4}$ & $-\tfrac{5}{4}(\hat{a}\cdot\hat{b})$
           & $\tfrac{5}{4}\cdot 2\sqrt{2}$
           & $5$ \\
-          $2$            & $2$               & $-2\,(\hat{a}\cdot\hat{b})$
+          $2$ & $2$ & $-2\,(\hat{a}\cdot\hat{b})$
           & $2\cdot 2\sqrt{2}$
           & $8$ \\
-          $\tfrac{5}{2}$ & $\tfrac{35}{12}$  & $-\tfrac{35}{12}(\hat{a}\cdot\hat{b})$
+          $\tfrac{5}{2}$ & $\tfrac{35}{12}$ & $-\tfrac{35}{12}(\hat{a}\cdot\hat{b})$
           & $\tfrac{35}{12}\cdot 2\sqrt{2}$
           & $\tfrac{35}{3}$ \\
           \bottomrule
@@ -492,15 +503,15 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       Extending it to arbitrary observables, continuous spectra, and multipartite systems beyond the
       single-pair setting remains open, as noted in~\cite{Beau2026m}.
 
-      \medskip
+      \newpage
 
-      \noindent\textit{The author acknowledges the use of large language models as a supportive tool for
+  \section*{Acknowledgments}
+  The author acknowledges the use of large language models as a supportive tool for
   refining language, structure, and internal consistency during the development of this manuscript.
   All conceptual contributions, theoretical choices, and interpretations remain the sole responsibility
-  of the author.}
+  of the author.
 
-      \newpage
-      \bibliographystyle{plain}
-      \bibliography{cosmochrony-bibliography}
+  \bibliographystyle{plain}
+  \bibliography{cosmochrony-bibliography}
 
 \end{document}
