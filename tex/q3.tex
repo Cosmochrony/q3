@@ -48,8 +48,11 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
     of~\cite{Beau2026q1,Beau2026q2} and the Born--Infeld (BI) neutrality of the conjugate pair
     $(\rho_c, \rho_{q-c})$ together force the bipartite proto-state to be the singlet
     $|\Omega_j\rangle = \frac{1}{\sqrt{2j+1}}\sum_{m=-j}^{j}(-1)^{j-m}|m\rangle|-m\rangle$.
-    The singlet is shown to satisfy the isotropy condition $M \propto I$ by a direct
-    time-reversal identity, closing the identification gap of~\cite{Beau2026q2}.
+    The singlet is uniquely selected by the diagonal $2I$-invariance of the admissible pair
+    (Schur's lemma applied to the Clebsch--Gordan decomposition of $\chi_{2j+1}\otimes\chi_{2j+1}$),
+    and is shown to satisfy the isotropy condition $M \propto I$ via the singlet identity
+    $(J_a^{(1)}+J_a^{(2)})|\Omega_j\rangle = 0$,
+    closing the identification gap of~\cite{Beau2026q2}.
     The universal correlator
     \[
       E(\hat{a},\hat{b}) = -\frac{j(j+1)}{3}\,(\hat{a}\cdot\hat{b})
@@ -65,7 +68,7 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
   \medskip
   \noindent\textbf{Keywords.}
   non-injective projection; quantum foundations; SU(2) symmetry; admissibility;
-  spin; singlet correlator; Casimir identity; Born rule; phase coherence; time reversal
+  spin; singlet correlator; Casimir identity; Born rule; phase coherence; Schur's lemma
 
   \newpage
   \tableofcontents
@@ -108,8 +111,11 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
         This is a direct extension of Theorem~3.1 of~\cite{Beau2026q2}.
 
         \item \textbf{Theorem~\ref{thm:proto-state}} (Proto-state is the singlet, all $j$).
-        Phase coherence and BI neutrality together force the bipartite proto-state of any admissible sector
-        to be the singlet $|\Omega_j\rangle$.
+        BI indiscernibility forces the proto-state to be invariant under the diagonal $2I$-action
+        on $V_j \otimes V_j$.
+        By Schur's lemma applied to the Clebsch--Gordan decomposition
+        $\chi_{2j+1}\otimes\chi_{2j+1} = \bigoplus_{J=0}^{2j}\chi_{2J+1}$,
+        the unique normalised invariant vector is the singlet $|\Omega_j\rangle$.
         This closes the open identification step of~\cite{Beau2026q2}.
 
         \item \textbf{Theorem~\ref{thm:correlator}} (Universal correlator).
@@ -164,20 +170,23 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       \label{tab:sectors}
     \end{table}
 
-    \subsection{BI parity action for all $j$}
+    \subsection{BI parity action and the antiunitary spin conjugation}
 
       The Born--Infeld parity involution on the Weil representation is the exchange $c \leftrightarrow q-c$
       of conjugate blocks, which acts on the representation $\chi_{2j+1}$ by complex conjugation:
       $\rho_c \mapsto \overline{\rho_c} = \rho_{q-c}$ (O17,~\cite{Beau2026a21}).
-      In the standard Condon--Shortley phase convention, time reversal acts on the $J_z$-eigenbasis as
+      We use the standard Condon--Shortley phase convention and denote by $\mathcal{C}_j$ the
+      \emph{antiunitary spin conjugation}
       \begin{equation}
-        \mathcal{T}\,|m\rangle = (-1)^{j-m}\,|-m\rangle,
+        \mathcal{C}_j\,|m\rangle = (-1)^{j-m}\,|-m\rangle,
         \qquad m \in \{-j,\ldots,+j\},
-        \label{eq:time-reversal}
+        \label{eq:spin-conjugation}
       \end{equation}
-      and satisfies $\mathcal{T}^{-1}J_a\,\mathcal{T} = -J_a$ for each angular momentum component.
-      In any spin-$j$ representation of $\mathrm{SU}(2)$, complex conjugation is equivalent to this
-      time-reversal action.
+      which satisfies $\mathcal{C}_j^{-1} J_a \mathcal{C}_j = -J_a$ for each angular momentum component $a$.
+      This is a purely representation-theoretic structure --- the unique antiunitary map on $V_{\chi_{2j+1}}$
+      intertwining $\chi_{2j+1}$ with its dual $\overline{\chi_{2j+1}}$ under the Condon--Shortley
+      convention --- and carries no physical interpretation beyond its role as the duality map of the
+      representation.
       In particular, the $J_z$-eigenvalue of the conjugate block $\rho_{q-c}$ is $-m$ whenever the
       eigenvalue of $\rho_c$ is $m$.
       This is the BI parity action on spin eigenvalues:
@@ -213,8 +222,9 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
 
     This section closes the open step of~\cite{Beau2026q2}: the identification of the unique isotropic
     fibre state with the proto-state selected by admissibility, for all admissible sectors of $2I$.
-    The argument has three steps: BI parity restricts the bipartite support, BI neutrality forces zero
-    total angular momentum, and a recursion relation uniquely identifies the singlet.
+    The argument proceeds in two steps: BI parity restricts the bipartite support to the
+    parity-paired subspace, and Schur's lemma applied to the diagonal $2I$-action uniquely
+    identifies the state within that subspace as the singlet.
 
     \subsection{BI parity restricts the bipartite support}
 
@@ -230,37 +240,11 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
         \label{eq:parity-form}
       \end{equation}
 
-    \subsection{BI neutrality forces zero total angular momentum}
-
-      \begin{definition}[BI neutrality]
-        \label{def:neutrality}
-        The conjugate pair $(\rho_c, \rho_{q-c})$ is BI-neutral if the bipartite proto-state carries no net
-        angular momentum: $(J_a^{(1)} + J_a^{(2)})|\psi\rangle = 0$ for all $a \in \{x,y,z\}$.
-      \end{definition}
-
-      BI neutrality is forced by the structure of the admissible projection.
-      The BI indiscernibility of conjugate blocks (O17--O18,~\cite{Beau2026a21,Beau2026a22}) states that no
-      admissible observable can distinguish $\rho_c$ from $\rho_{q-c}$.
-      The total angular momentum $\vec{J}^{\,\mathrm{tot}} = \vec{J}^{(1)} + \vec{J}^{(2)}$ is symmetric
-      under exchange $c \leftrightarrow q-c$; a non-vanishing expectation
-      $\langle \vec{J}^{\,\mathrm{tot}} \rangle_\psi \neq 0$ would define a preferred direction in
-      $S^2 \subset \mathrm{Im}\,\mathbb{H}$, contradicting the icosahedral isotropy of the generating set $S$
-      of $2I$~\cite{Beau2026a27}.
-      The same indiscernibility also excludes residual variance of a total component: for each
-      $a \in \{x,y,z\}$, one has
-      $\langle\psi|(J_a^{\mathrm{tot}})^2|\psi\rangle = 0$.
-      Since $(J_a^{\mathrm{tot}})^2$ is a positive operator, this implies
-      $J_a^{\mathrm{tot}}|\psi\rangle = 0$.
-      Indeed, for any positive operator $A \geq 0$, the condition
-      $\langle\psi|A|\psi\rangle = 0$ gives $A^{1/2}|\psi\rangle = 0$, hence $A|\psi\rangle = 0$.
-      Applying this to $A=(J_a^{\mathrm{tot}})^2$ gives Definition~\ref{def:neutrality}.
-
-    \subsection{Recursion identifies the singlet}
+    \subsection{Schur's lemma identifies the singlet}
 
       \begin{theorem}[Proto-state is the singlet]
         \label{thm:proto-state}
-        Under the BI parity constraint~\eqref{eq:parity-form} and BI neutrality
-        (Definition~\ref{def:neutrality}), the bipartite proto-state is the singlet
+        The bipartite proto-state of any admissible sector $\chi_{2j+1}$ of $2I$ is the singlet
         \begin{equation}
           |\psi\rangle = |\Omega_j\rangle
           := \frac{1}{\sqrt{2j+1}}\sum_{m=-j}^{j}(-1)^{j-m}\,|m\rangle\otimes|-m\rangle.
@@ -269,24 +253,42 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       \end{theorem}
 
       \begin{proof}
-        The condition $J_z^{\mathrm{tot}}|\psi\rangle = 0$ is satisfied by any state of the
-        form~\eqref{eq:parity-form}, since $(m + (-m)) = 0$ for each term.
-
-        The condition $J_x^{\mathrm{tot}}|\psi\rangle = 0$ is non-trivial.
-        Acting with $J_x^{(1)} + J_x^{(2)}$ on~\eqref{eq:parity-form} and collecting the coefficient of
-        each basis vector $|m'\rangle|-(m')\rangle^{\perp}$ (states outside the parity-paired subspace), one
-        finds that each off-diagonal component $|m+1\rangle|-m\rangle$ appears with coefficient
-        \[
-          \tfrac{1}{2}\bigl(c_m + c_{m+1}\bigr)\sqrt{(j-m)(j+m+1)}.
-        \]
-        Since $\sqrt{(j-m)(j+m+1)} > 0$ for $-j \leq m < j$, the vanishing condition requires
+        The BI indiscernibility of conjugate blocks (O17--O18,~\cite{Beau2026a21,Beau2026a22}) states that
+        no admissible observable can distinguish $\rho_c$ from $\rho_{q-c}$.
+        Consequently, the proto-state must be invariant under the diagonal action of $2I$ on
+        $V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$: for every $g \in 2I$,
         \begin{equation}
-          c_{m+1} = -c_m \qquad \text{for all } m \in \{-j,\ldots,j-1\}.
-          \label{eq:recursion}
+          \bigl(D_j(g) \otimes D_j(g)\bigr)|\psi\rangle = |\psi\rangle,
+          \label{eq:2I-invariance}
         \end{equation}
-        The unique normalised solution is $c_m = (-1)^{j-m}/\sqrt{2j+1}$, which is
-        precisely~\eqref{eq:singlet}.
-        By symmetry, $J_y^{\mathrm{tot}}|\psi\rangle = 0$ imposes the same recursion.
+        where $D_j$ denotes the spin-$j$ representation of $2I \subset \mathrm{SU}(2)$.
+
+        The Clebsch--Gordan decomposition of the tensor product as an $\mathrm{SU}(2)$ representation is
+        \begin{equation}
+          \chi_{2j+1} \otimes \chi_{2j+1} = \bigoplus_{J=0}^{2j} \chi_{2J+1}.
+          \label{eq:CG}
+        \end{equation}
+        Each summand $\chi_{2J+1}$ appears with multiplicity one, and the $J=0$ summand is the
+        one-dimensional trivial representation spanned by $|\Omega_j\rangle$.
+        Restricting to $2I \subset \mathrm{SU}(2)$, the decomposition~\eqref{eq:CG} descends to a
+        decomposition of $2I$-representations in which the trivial component
+        ($J = 0$, spanned by $|\Omega_j\rangle$) remains one-dimensional.
+        This holds for each $j \in \{\tfrac{1}{2}, 1, \tfrac{3}{2}, 2, \tfrac{5}{2}\}$: the
+        restriction of $\chi_{2J+1}$ to $2I$ is non-trivial for $J \geq 1$ in each case, so the
+        trivial isotypic component of $V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$ is exactly
+        $\mathrm{span}\{|\Omega_j\rangle\}$.
+
+        By Schur's lemma applied to the $2I$-representation~\eqref{eq:CG}, any vector
+        satisfying~\eqref{eq:2I-invariance} must lie in the trivial isotypic component.
+        Combined with normalisation, $|\psi\rangle = |\Omega_j\rangle$.
+
+        To verify that $|\Omega_j\rangle$ is indeed $2I$-invariant: acting with
+        $J_x^{(1)} + J_x^{(2)}$ on~\eqref{eq:singlet} and collecting the coefficient of each
+        off-diagonal component $|m+1\rangle|-m\rangle$, one finds the coefficient
+        $\tfrac{1}{2}(c_m + c_{m+1})\sqrt{(j-m)(j+m+1)}$ where $c_m = (-1)^{j-m}/\sqrt{2j+1}$.
+        Since $c_{m+1} = -c_m$ for all $m$, this coefficient vanishes; similarly for $J_y$ and $J_z$.
+        Thus $(J_a^{(1)} + J_a^{(2)})|\Omega_j\rangle = 0$ for all $a$,
+        confirming $|\Omega_j\rangle$ lies in the trivial isotypic component.
       \end{proof}
 
       \begin{remark}[Closing the open step of Q2]
@@ -297,9 +299,9 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       \end{remark}
 
       \begin{remark}[Relation to the Q1 derivation]
-        For $j = \tfrac{1}{2}$, the recursion~\eqref{eq:recursion} gives $c_{1/2} = -c_{-1/2}$,
-        yielding $|\Omega_{1/2}\rangle \propto |+\tfrac{1}{2}\rangle|-\tfrac{1}{2}\rangle
-        - |-\tfrac{1}{2}\rangle|+\tfrac{1}{2}\rangle$, the standard spin-$\tfrac{1}{2}$ singlet.
+        For $j = \tfrac{1}{2}$, the singlet~\eqref{eq:singlet} reduces to
+        $|\Omega_{1/2}\rangle \propto |{+\tfrac{1}{2}}\rangle|{-\tfrac{1}{2}}\rangle
+        - |{-\tfrac{1}{2}}\rangle|{+\tfrac{1}{2}}\rangle$, the standard spin-$\tfrac{1}{2}$ singlet.
         The present proof is the uniform extension of the identification performed, by a different route,
         in Q1~\cite{Beau2026q1}.
       \end{remark}
@@ -316,41 +318,49 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       \end{lemma}
 
       \begin{proof}
-        We use the standard Condon--Shortley phase convention, in which the antiunitary
-        time-reversal operator $\mathcal{T}$ acts on the spin-$j$ representation as
-        $\mathcal{T}|m\rangle = (-1)^{j-m}|-m\rangle$~\eqref{eq:time-reversal} and satisfies
-        $\mathcal{T}^{-1}J_b\,\mathcal{T} = -J_b$.
-        Hence
-        $|\Omega_j\rangle = \frac{1}{\sqrt{2j+1}}\sum_m |m\rangle \otimes \mathcal{T}|m\rangle$.
-        Using the resolution of identity $\sum_m |m\rangle\langle m| = \mathbf{1}$:
-        \begin{align}
-          \langle\Omega_j|J_a^{(1)}J_b^{(2)}|\Omega_j\rangle
-          &= \frac{1}{2j+1}\sum_{m,m'}\langle m'|J_a|m\rangle\,
-          \langle\mathcal{T}m'|J_b|\mathcal{T}m\rangle \notag \\
-          &= \frac{1}{2j+1}\,\tr\!\bigl(J_a\,(\mathcal{T}^{-1}J_b\,\mathcal{T})\bigr).
-          \label{eq:trace-step}
-        \end{align}
-        Substituting $\mathcal{T}^{-1}J_b\,\mathcal{T} = -J_b$ into~\eqref{eq:trace-step} gives
+        By Theorem~\ref{thm:proto-state}, $(J_a^{(1)} + J_a^{(2)})|\Omega_j\rangle = 0$, so
+        \begin{equation}
+          J_a^{(2)}|\Omega_j\rangle = -J_a^{(1)}|\Omega_j\rangle.
+          \label{eq:singlet-identity}
+        \end{equation}
+        Using~\eqref{eq:singlet-identity} on the second factor:
         \begin{equation}
           \langle\Omega_j|J_a^{(1)}J_b^{(2)}|\Omega_j\rangle
-          = -\frac{\tr_j(J_a J_b)}{2j+1}.
-          \label{eq:tr-formula}
+          = -\langle\Omega_j|(J_a J_b)^{(1)}|\Omega_j\rangle.
+          \label{eq:reduce-to-single}
         \end{equation}
-        The standard $\mathrm{SU}(2)$ trace identity gives
-        $\tr_j(J_a J_b) = \frac{j(j+1)(2j+1)}{3}\,\delta_{ab}$
-        (verified by $\sum_{m=-j}^{j}m^2 = j(j+1)(2j+1)/3$).
-        Substituting:
+        It remains to evaluate $\langle\Omega_j|(J_a J_b)^{(1)}|\Omega_j\rangle$.
+        Expanding using the explicit form~\eqref{eq:singlet} and the resolution of identity on the second
+        factor $\sum_m |-m\rangle\langle -m| = \mathbf{1}$:
+        \begin{equation}
+          \langle\Omega_j|(J_a J_b)^{(1)}|\Omega_j\rangle
+          = \frac{1}{2j+1}\sum_{m=-j}^{j}\langle m|J_a J_b|m\rangle
+          = \frac{\tr_j(J_a J_b)}{2j+1}.
+          \label{eq:trace-step}
+        \end{equation}
+        Here the phases $(-1)^{j-m}(-1)^{j-m} = 1$ cancel, and $\langle{-m'}|{-m}\rangle = \delta_{mm'}$
+        reduces the double sum to a single trace.
+        Substituting into~\eqref{eq:reduce-to-single}:
+        \begin{equation}
+          M^{ab}
+          = -\frac{\tr_j(J_a J_b)}{2j+1}.
+          \label{eq:M-trace}
+        \end{equation}
+        The standard $\mathrm{SU}(2)$ trace identity $\tr_j(J_a J_b) = \tfrac{j(j+1)(2j+1)}{3}\,\delta_{ab}$
+        (following from $\sum_{m=-j}^{j}m^2 = j(j+1)(2j+1)/3$) gives:
         \begin{equation}
           M^{ab} = -\frac{j(j+1)}{3}\,\delta^{ab}.
           \label{eq:isotropy}
         \end{equation}
+        All steps involve only linear operators on the Hilbert space $V_{\chi_{2j+1}}$; no antilinear map
+        appears in the computation.
       \end{proof}
 
       Equation~\eqref{eq:isotropy} confirms that the singlet satisfies the isotropy condition
       $M \propto I$ required by the admissibility structure of $2I$ (O23,~\cite{Beau2026a27}):
       the proto-state is isotropic by virtue of being the singlet, and the singlet is uniquely
-      selected by admissibility (Theorem~\ref{thm:proto-state}).
-      These two facts together close the identification gap.
+      selected by the diagonal $2I$-invariance via Schur's lemma (Theorem~\ref{thm:proto-state}).
+      These two facts together close the identification gap of~\cite{Beau2026q2}.
 
     \subsection{The universal correlator}
 
