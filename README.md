@@ -1,8 +1,8 @@
 # Q3 — Universal Spin-$j$ Singlet from Admissibility
 
 This repository contains the source of the **Q3 Cosmochrony paper**
-[*Universal Spin-$j$ Singlet from Admissibility: Completion of the $\mathrm{SU}(2)$ Quantum
-Sector*](out/q3.pdf).
+*Universal Spin-$j$ Singlet from Admissibility: Completion of the $\mathrm{SU}(2)$ Quantum
+Sector*.
 
 The companion paper Q2 derives the singlet correlator
 $E(\hat a,\hat b) = -\tfrac54(\hat a\cdot\hat b)$ for the spin-$\tfrac32$ sector of the binary
@@ -43,7 +43,6 @@ q3/
 
 ## Links
 
-- 📄 [Paper PDF](out/q3.pdf)
 - 🔗 DOI: [10.5281/zenodo.19979535](https://doi.org/10.5281/zenodo.19979535)
 - 🌐 Website: https://cosmochrony.org/science/quantum-structure/q3/
 
