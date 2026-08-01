@@ -13,13 +13,15 @@ $Q_8 \hookrightarrow 2I \hookrightarrow \mathrm{SU}(2)$.
 
 ## Core Result
 
-For any irreducible representation $\chi_{2j+1}$ of $2I$, the phase-coherence constraint (Q1, Q2)
+Within the bipartite tensor-product composition $V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$ of the
+conjugate pair — a supplied composition structure (a K4 crossing), not derived from Axioms A1–A4 —
+for any irreducible representation $\chi_{2j+1}$ of $2I$, the phase-coherence constraint (Q1, Q2)
 and the Born–Infeld neutrality of the conjugate pair $(\rho_c, \rho_{q-c})$ together **force the
 bipartite proto-state to be the singlet**
 $|\Omega_j\rangle = \frac{1}{\sqrt{2j+1}}\sum_{m=-j}^{j}(-1)^{j-m}|m\rangle|-m\rangle$.
-The singlet is uniquely selected by the diagonal $2I$-invariance of the admissible pair (Schur's
-lemma on the Clebsch–Gordan decomposition) and satisfies the isotropy condition $M \propto I$ via
-$(J_a^{(1)}+J_a^{(2)})|\Omega_j\rangle = 0$.
+The singlet is uniquely selected, within that supplied composition, by the diagonal $2I$-invariance
+of the admissible pair (Schur's lemma on the Clebsch–Gordan decomposition) and satisfies the
+isotropy condition $M \propto I$ via $(J_a^{(1)}+J_a^{(2)})|\Omega_j\rangle = 0$.
 
 The universal correlator
 $$E(\hat a,\hat b) = -\frac{j(j+1)}{3}\,(\hat a\cdot\hat b)$$

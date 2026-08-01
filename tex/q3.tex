@@ -44,15 +44,17 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
     with the admissibility-selected proto-state.
     The present paper closes this step and extends the result to all admissible sectors of the chain
     $Q_8 \hookrightarrow 2I \hookrightarrow \mathrm{SU}(2)$.
-    We prove that for any irreducible representation $\chi_{2j+1}$ of $2I$, the phase-coherence constraint
+    Within the bipartite tensor-product composition $V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$ of the
+    conjugate pair --- a supplied composition structure, not derived from Axioms A1--A4 --- we prove
+    that for any irreducible representation $\chi_{2j+1}$ of $2I$, the phase-coherence constraint
     of~\cite{Beau2026q1,Beau2026q2} and the Born--Infeld (BI) neutrality of the conjugate pair
     $(\rho_c, \rho_{q-c})$ together force the bipartite proto-state to be the singlet
     $|\Omega_j\rangle = \frac{1}{\sqrt{2j+1}}\sum_{m=-j}^{j}(-1)^{j-m}|m\rangle|-m\rangle$.
-    The singlet is uniquely selected by the diagonal $2I$-invariance of the admissible pair
-    (Schur's lemma applied to the Clebsch--Gordan decomposition of $\chi_{2j+1}\otimes\chi_{2j+1}$),
-    and is shown to satisfy the isotropy condition $M \propto I$ via the singlet identity
-    $(J_a^{(1)}+J_a^{(2)})|\Omega_j\rangle = 0$,
-    closing the identification gap of~\cite{Beau2026q2}.
+    The singlet is uniquely selected, within that supplied composition, by the diagonal
+    $2I$-invariance of the admissible pair (Schur's lemma applied to the Clebsch--Gordan
+    decomposition of $\chi_{2j+1}\otimes\chi_{2j+1}$), and is shown to satisfy the isotropy condition
+    $M \propto I$ via the singlet identity $(J_a^{(1)}+J_a^{(2)})|\Omega_j\rangle = 0$,
+    closing the identification gap of~\cite{Beau2026q2} within that composition.
     The universal correlator
     \[
       E(\hat{a},\hat{b}) = -\frac{j(j+1)}{3}\,(\hat{a}\cdot\hat{b})
@@ -111,12 +113,15 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
         This is a direct extension of Theorem~3.1 of~\cite{Beau2026q2}.
 
         \item \textbf{Theorem~\ref{thm:proto-state}} (Proto-state is the singlet, all $j$).
-        BI indiscernibility forces the proto-state to be invariant under the diagonal $2I$-action
-        on $V_j \otimes V_j$.
+        Within the bipartite composition $V_j \otimes V_j$ --- supplied, not derived from A1--A4
+        (see the K4-crossing remark of Section~\ref{sec:proto}) --- BI indiscernibility forces the
+        proto-state to be invariant under the diagonal $2I$-action.
         By Schur's lemma applied to the Clebsch--Gordan decomposition
         $\chi_{2j+1}\otimes\chi_{2j+1} = \bigoplus_{J=0}^{2j}\chi_{2J+1}$,
-        the unique normalised invariant vector is the singlet $|\Omega_j\rangle$.
-        This closes the open identification step of~\cite{Beau2026q2}.
+        the unique normalised invariant vector within that composition is the singlet
+        $|\Omega_j\rangle$.
+        This closes the open identification step of~\cite{Beau2026q2} within the supplied
+        composition.
 
         \item \textbf{Theorem~\ref{thm:correlator}} (Universal correlator).
         For any admissible sector $\chi_{2j+1}$ of $2I$,
@@ -132,6 +137,11 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
       of~\cite{Beau2026q2}, which is not re-derived here).
       The present paper establishes the quantum structure conditional on the sector; the sector selection
       remains the result of~\cite{Beau2026q2}.
+      The paper also does not derive the bipartite composition $V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$
+      itself: that the conjugate pair's joint proto-state should be described within the tensor product
+      of two copies of the same irreducible representation is a supplied composition structure (a K4
+      crossing), not a consequence of Axioms A1--A4 or of Theorem~\ref{thm:phase-coherence}.
+      What is derived is the state's identity \emph{within} that supplied composition.
 
       \newpage
 
@@ -220,7 +230,8 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
   \section{Proto-state identification: the singlet for all $j$}
     \label{sec:proto}
 
-    This section closes the open step of~\cite{Beau2026q2}: the identification of the unique isotropic
+    This section closes the open step of~\cite{Beau2026q2}: the identification, within the supplied
+    bipartite composition $V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$, of the unique isotropic
     fibre state with the proto-state selected by admissibility, for all admissible sectors of $2I$.
     The argument proceeds in two steps: BI parity restricts the bipartite support to the
     parity-paired subspace, and Schur's lemma applied to the diagonal $2I$-action uniquely
@@ -228,9 +239,10 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
 
     \subsection{BI parity restricts the bipartite support}
 
-      By Theorem~\ref{thm:phase-coherence}, the bipartite proto-state $|\psi\rangle \in
-  V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$ of the conjugate pair $(\rho_c, \rho_{q-c})$ is a pure
-      coherent state.
+      By Theorem~\ref{thm:phase-coherence}, admissibility preserves the phase coherence of the
+      conjugate pair $(\rho_c, \rho_{q-c})$; within the supplied bipartite composition of
+      Remark~\ref{rem:k4-crossing}, the joint proto-state $|\psi\rangle \in
+  V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$ is accordingly a pure coherent state.
       By the BI parity action~\eqref{eq:parity-action}, the block $\rho_{q-c}$ carries eigenvalue $-m$
       whenever $\rho_c$ carries $m$.
       Consequently, the proto-state is supported on the parity-paired subspace:
@@ -304,6 +316,22 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
         - |{-\tfrac{1}{2}}\rangle|{+\tfrac{1}{2}}\rangle$, the standard spin-$\tfrac{1}{2}$ singlet.
         The present proof is the uniform extension of the identification performed, by a different route,
         in Q1~\cite{Beau2026q1}.
+      \end{remark}
+
+      \begin{remark}[The bipartite composition is a K4 crossing]
+        \label{rem:k4-crossing}
+        The ambient space $V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$ in which the conjugate pair's joint
+        proto-state was sought above is a supplied composition structure, not a consequence of
+        Axioms A1--A4.
+        Theorem~\ref{thm:phase-coherence} establishes only that admissible transitions preserve phase
+        coherence between the two blocks $\rho_c$ and $\rho_{q-c}$; it says nothing about a
+        tensor-product ambient space.
+        The finite effective-composition contract of~\cite{Beau2026esub} characterises the support and
+        preparation layers of independent effective subsystems but leaves the general states-and-effects
+        (tensor-product) layer open; this paper's bipartite space is accordingly a construction choice,
+        taken as an input rather than derived, and typed here as a K4 crossing.
+        Theorem~\ref{thm:proto-state} identifies the proto-state \emph{within} this supplied
+        composition; it is not a derivation of the composition itself.
       \end{remark}
 
   \section{Isotropy and the universal correlator}
@@ -476,14 +504,17 @@ Completion of the $\mathrm{SU}(2)$ Quantum Sector}
 
     \begin{remark}[What is now established]
       Combining the results of Q1~\cite{Beau2026q1}, Q2~\cite{Beau2026q2}, and the present paper,
-      the structural derivation of quantum mechanics from admissibility is complete for all five admissible
+      the structural derivation of quantum mechanics from admissibility is complete, within the
+      supplied bipartite composition of Remark~\ref{rem:k4-crossing}, for all five admissible
       sectors $j \in \{\tfrac{1}{2}, 1, \tfrac{3}{2}, 2, \tfrac{5}{2}\}$ of $2I$:
       (i) phase coherence is derived from admissibility (Q1 Theorem~2.7, extended here to all $j$);
-      (ii) the proto-state is identified with the singlet (Theorem~\ref{thm:proto-state}, closing the Q2
-      open step);
+      (ii) within that supplied composition, the proto-state is identified with the singlet
+      (Theorem~\ref{thm:proto-state}, closing the Q2 open step);
       (iii) the singlet correlator $E(\hat{a},\hat{b}) = -j(j+1)/3\cdot(\hat{a}\cdot\hat{b})$ is derived
-      without postulates (Theorem~\ref{thm:correlator});
+      without further postulates, given that composition (Theorem~\ref{thm:correlator});
       (iv) the Born rule holds in each sector (Corollary~\ref{cor:born-rule}).
+      The bipartite composition itself remains supplied, not derived from A1--A4
+      (Remark~\ref{rem:k4-crossing}).
       The admissibility flow of Q2 (Theorem~8.6 of~\cite{Beau2026q2}) then selects
       $j = \tfrac{1}{2}$ as the unique stable physical sector in the LPS limit $p \to \infty$, recovering
       the standard correlator $E = -\hat{a}\cdot\hat{b}$ and the standard Tsirelson bound $2\sqrt{2}$.
