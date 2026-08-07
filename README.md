@@ -1,37 +1,40 @@
-# Q3 — Universal Spin-$j$ Singlet from Admissibility
+# Q3 — Diagonal $2I$-Invariance Selects the Universal Spin-$j$ Singlet and Its Casimir Correlator
 
-This repository contains the source of the **Q3 Cosmochrony paper**
-*Universal Spin-$j$ Singlet from Admissibility: Completion of the $\mathrm{SU}(2)$ Quantum
-Sector*.
-
-The companion paper Q2 derives the singlet correlator
-$E(\hat a,\hat b) = -\tfrac54(\hat a\cdot\hat b)$ for the spin-$\tfrac32$ sector of the binary
-icosahedral group $2I$, leaving open the identification of the unique isotropic fibre state
-with the admissibility-selected proto-state. This paper closes that step and extends the
-result to all admissible sectors of the chain
-$Q_8 \hookrightarrow 2I \hookrightarrow \mathrm{SU}(2)$.
+This repository contains the source of the **Q3 Cosmochrony companion note**
+*Diagonal $2I$-Invariance Selects the Universal Spin-$j$ Singlet and Its
+Casimir Correlator*.
 
 ## Core Result
 
-Within the bipartite tensor-product composition $V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$ of the
-conjugate pair — a supplied composition structure (a K4 crossing), not derived from Axioms A1–A4 —
-for any irreducible representation $\chi_{2j+1}$ of $2I$, the phase-coherence constraint (Q1, Q2)
-and the Born–Infeld neutrality of the conjugate pair $(\rho_c, \rho_{q-c})$ together **force the
-bipartite proto-state to be the singlet**
-$|\Omega_j\rangle = \frac{1}{\sqrt{2j+1}}\sum_{m=-j}^{j}(-1)^{j-m}|m\rangle|-m\rangle$.
-The singlet is uniquely selected, within that supplied composition, by the diagonal $2I$-invariance
-of the admissible pair (Schur's lemma on the Clebsch–Gordan decomposition) and satisfies the
-isotropy condition $M \propto I$ via $(J_a^{(1)}+J_a^{(2)})|\Omega_j\rangle = 0$.
+For each of the five representations $\chi_{2j+1}$, $j \in \{\tfrac12, 1,
+\tfrac32, 2, \tfrac52\}$, obtained by restricting the spin-$j$ representation
+of $\mathrm{SU}(2)$ to the binary icosahedral group $2I$, this note proves a
+conditional theorem: given a bipartite carrier
+$V_{\chi_{2j+1}} \otimes V_{\chi_{2j+1}}$ (a supplied composition structure,
+not derived from any admissibility axiom) and the explicit hypothesis that a
+state on that carrier is invariant under the diagonal action of $2I$, the
+state is uniquely the $\mathrm{SU}(2)$ singlet
+$|\Omega_j\rangle = \tfrac{1}{\sqrt{2j+1}}\sum_m(-1)^{j-m}|m\rangle|-m\rangle$,
+up to phase. The proof uses
+$(V_j \otimes V_j)^{2I} \cong \mathrm{Hom}_{2I}(V_j^*, V_j)$, one-dimensional
+by Schur's lemma whenever the restriction of $V_j$ to $2I$ is irreducible and
+self-dual — which holds for all five sectors, a case of the classical McKay
+correspondence for the binary icosahedral group. Given the singlet, the
+two-point correlator follows by an explicit trace computation:
+$E(\hat a,\hat b) = -\tfrac{j(j+1)}{3}(\hat a\cdot\hat b)$.
 
-The universal correlator
-$$E(\hat a,\hat b) = -\frac{j(j+1)}{3}\,(\hat a\cdot\hat b)$$
-follows without new postulates for all $j \in \{\tfrac12, 1, \tfrac32, 2, \tfrac52\}$ — the
-complete admissible spectrum of $2I$.
+**What this note does not claim**: it does not derive the diagonal-invariance
+hypothesis from admissibility or from any Born–Infeld indiscernibility
+argument, does not derive phase coherence, the Born rule, or a
+CHSH/Tsirelson-type bound, and does not select $j=\tfrac12$ as a physically
+preferred sector. See the paper's Introduction and "What is not claimed"
+section for the full list.
 
 ## Keywords
 
-Spin-$j$ singlet, binary icosahedral group, admissibility, Bell correlator, Schur's lemma,
-Clebsch–Gordan, isotropy, SU(2) quantum sector.
+Binary icosahedral group, SU(2) representation theory, Schur's lemma,
+Clebsch–Gordan decomposition, McKay correspondence, singlet state, Casimir
+identity.
 
 ## Repository Contents
 
@@ -45,16 +48,16 @@ q3/
 
 ## Links
 
-- 🔗 DOI: [10.5281/zenodo.19979535](https://doi.org/10.5281/zenodo.19979535)
+- 🔗 DOI: [10.5281/zenodo.19979535](https://doi.org/10.5281/zenodo.19979535) (concept DOI)
 - 🌐 Website: https://cosmochrony.org/science/quantum-structure/q3/
 
 ## Citation
 
-> J. Beau, *Universal Spin-$j$ Singlet from Admissibility: Completion of the $\mathrm{SU}(2)$
-> Quantum Sector*, Zenodo, 2026. DOI: 10.5281/zenodo.19979535.
+> J. Beau, *Diagonal $2I$-Invariance Selects the Universal Spin-$j$ Singlet
+> and Its Casimir Correlator*, Zenodo, 2026. DOI: 10.5281/zenodo.19979535.
 
 ## Acknowledgements
 
-Portions of the editorial refinement benefited from iterative interactions with large
-language models, used as analytical assistants. All claims and final formulations remain
-the sole responsibility of the author.
+Portions of the editorial refinement benefited from iterative interactions
+with large language models, used as analytical assistants. All claims and
+final formulations remain the sole responsibility of the author.
