@@ -1,18 +1,18 @@
 cff-version: 1.2.0
 message: "If you cite this work, please use the metadata from this file."
-title: "Universal Spin-j Singlet from Admissibility: Completion of the SU(2) Quantum Sector"
+title: "Diagonal 2I-Invariance Selects the Universal Spin-j Singlet and Its Casimir Correlator"
 type: software
 authors:
   - family-names: "Beau"
     given-names: "Jérôme"
 repository-code: "https://github.com/Cosmochrony/q3"
 url: "https://cosmochrony.org/science/quantum-structure/q3/"
-version: "1.1.2"
+version: "2.0"
 doi: "10.5281/zenodo.19979535"
 license: "CC-BY-4.0"
 preferred-citation:
   type: article
-  title: "Universal Spin-j Singlet from Admissibility: Completion of the SU(2) Quantum Sector"
+  title: "Diagonal 2I-Invariance Selects the Universal Spin-j Singlet and Its Casimir Correlator"
   authors:
     - family-names: "Beau"
       given-names: "Jérôme"
